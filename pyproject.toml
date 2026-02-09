@@ -1,0 +1,43 @@
+[project]
+name = "django-socket-layer"
+version = "0.1.0"
+description = "A structured WebSocket integration library for Django Channels with enum-driven message routing and Pydantic validation."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Luchko Maksym", email = "maxym.mlyc@gmail.com" }
+]
+classifiers = [
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "django>=5.0",
+    "channels>=4.0",
+    "pydantic>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Noret3/django-socket-layer"
+Repository = "https://github.com/Noret3/django-socket-layer"
+Issues = "https://github.com/Noret3/django-socket-layer/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["django_socket_layer"]
+
+[dependency-groups]
+dev = [
+    "black>=24.0.0",
+    "mypy>=1.8.0",
+    "ruff>=0.3.0",
+]
